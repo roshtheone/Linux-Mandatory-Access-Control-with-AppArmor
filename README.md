@@ -48,22 +48,22 @@ allowed root-level command execution.
 
 ### Application Installation
 
-![Application Installation](screenshots/phase-1/01-application-files.png)
+<img width="773" height="437" alt="image" src="https://github.com/user-attachments/assets/ec91e7cf-ae06-4e11-b9c8-937339baf0a5" />
 
-*Figure 1 — Extracted application package containing the
-Flask application, installation scripts, templates,
-and supporting files.*
+
+*Figure 1 shows the application files that were extracted from the cyber-def-policies-main directory.
+After installation, the ccd-server service was checked. The service was active and operational, indicating that the web application had started successfully.*
 
 ### Application Service Verification
 
-![Application Service](screenshots/phase-1/02-service-status.png)
+<img width="780" height="297" alt="image" src="https://github.com/user-attachments/assets/8039653c-4d49-4c78-aca6-6c6489e23383" />
 
 *Figure 2 — Verified that the ccd-server service was
 active and running inside the Linux virtual machine.*
 
 ### Application Landing Page
 
-![Application Landing Page](screenshots/phase-1/03-landing-page.png)
+<img width="742" height="400" alt="image" src="https://github.com/user-attachments/assets/24ae7007-3c8b-4998-b8b2-452ef5fc1e6c" />
 
 *Figure 3 — Application landing page displaying available
 features and identifying that the service runs with
@@ -71,56 +71,56 @@ root privileges.*
 
 ### Image Route
 
-![Image Route](screenshots/phase-1/04-image-route.png)
+<img width="775" height="405" alt="image" src="https://github.com/user-attachments/assets/bcb6676d-9c13-4711-a3bf-d9d6a133da14" />
 
 *Figure 4 — Tested the image route to verify that the
 application could display its static content.*
 
 ### System Process Statistics
 
-![Process Statistics](screenshots/phase-1/05-process-statistics.png)
+<img width="782" height="442" alt="image" src="https://github.com/user-attachments/assets/5c76316b-babb-427b-bdb1-a8f80cfaa848" />
 
 *Figure 5 — Application process statistics displaying
 system activity and running processes inside the VM.*
 
 ### Shell Feature Assessment
 
-![Shell Feature](screenshots/phase-1/06-shell-feature.png)
+<img width="778" height="437" alt="image" src="https://github.com/user-attachments/assets/3c6ee566-03b7-48aa-8ffb-efe551d3f345" />
 
 *Figure 6 — Reviewed the application's shell-related
 functionality to identify potential security risks.*
 
 ### File Upload Interface
 
-![File Upload](screenshots/phase-1/07-file-upload-page.png)
+<img width="777" height="442" alt="image" src="https://github.com/user-attachments/assets/cad1427f-f71d-4fe6-906e-1c18064555f7" />
 
 *Figure 7 — Web application interface providing file
 upload functionality.*
 
 ### Source Code Review
 
-![Source Code Review](screenshots/phase-1/08-source-code-review.png)
+<img width="773" height="292" alt="image" src="https://github.com/user-attachments/assets/7e3ed57c-a728-4f2f-849b-4d2205168a6f" />
 
 *Figure 8 — Reviewed the Flask source code and identified
 unsafe shell execution behavior.*
 
 ### Root-Level Access Verification
 
-![Root Access Verification](screenshots/phase-1/09-baseline-root-access.png)
+<img width="683" height="178" alt="image" src="https://github.com/user-attachments/assets/b58a0522-64d4-4767-9177-2c759224cfdc" />
 
 *Figure 9 — Controlled vulnerability testing confirmed
 root-level command execution through the application.*
 
 ### Application Response After Testing
 
-![Browser Response](screenshots/phase-1/10-baseline-browser-response.png)
+<img width="778" height="437" alt="image" src="https://github.com/user-attachments/assets/10d72631-2bfe-4e2f-aee2-2c5aa0a44fd0" />
 
 *Figure 10 — Browser response recorded after completing
 the reverse shell assessment.*
 
 ### Additional Vulnerability Analysis
 
-![Vulnerability Analysis](screenshots/phase-1/11-baseline-source-and-logs.png)
+<img width="780" height="457" alt="image" src="https://github.com/user-attachments/assets/ca6460a0-1496-4e30-885e-039e076ea4c3" />
 
 *Figure 11 — Additional source code and service logs
 reviewed during the vulnerability assessment.*
@@ -153,14 +153,14 @@ for normal application operation.
 
 ### AppArmor Service Verification
 
-![AppArmor Service](screenshots/phase-2/01-apparmor-status.png)
+<img width="772" height="460" alt="image" src="https://github.com/user-attachments/assets/a5ee015a-666c-4d55-bf43-f0436951a58f" />
 
 *Figure 12 — Verified that AppArmor was active and
 available to enforce security profiles inside the VM.*
 
 ### Application Behavior Review
 
-![Application Behavior](screenshots/phase-2/02-unsafe-route-review.png)
+<img width="773" height="327" alt="image" src="https://github.com/user-attachments/assets/0b4ad31f-bd7a-4138-86d3-fb0361536887" />
 
 *Figure 13 — Reviewed the unsafe application behavior
 that needed to be restricted through mandatory
@@ -168,14 +168,15 @@ access control.*
 
 ### AppArmor Profile Creation and Enforcement
 
-![AppArmor Enforcement](screenshots/phase-2/03-profile-load-enforce.png)
+<img width="776" height="107" alt="image" src="https://github.com/user-attachments/assets/24b21e6d-5f9a-41fe-936d-75435e16fe8d" />
 
 *Figure 14 — Created, loaded, and enabled enforcement
 for the application's AppArmor security profile.*
 
 ### AppArmor Security Policy - Part 1
 
-![AppArmor Policy Part 1](screenshots/phase-2/04-policy-part-1.png)
+<img width="777" height="561" alt="image" src="https://github.com/user-attachments/assets/82f18f2d-4603-45ce-b86d-9f358bc5a813" />
+<img width="625" height="492" alt="image" src="https://github.com/user-attachments/assets/43b641c5-500d-4253-bdaa-7d074b1f1638" />
 
 *Figure 15 — AppArmor policy defining access permissions
 for application files, libraries, and required
@@ -183,21 +184,20 @@ system resources.*
 
 ### AppArmor Security Policy - Part 2
 
-![AppArmor Policy Part 2](screenshots/phase-2/05-policy-part-2.png)
-
+<img width="610" height="366" alt="image" src="https://github.com/user-attachments/assets/20be52d4-5f8c-49ab-a086-1b3318302d09" />
 *Figure 16 — Explicit policy restrictions designed to
 prevent execution of interactive shell binaries.*
 
 ### Allowed Application Behavior
 
-![Allowed Application Behavior](screenshots/phase-2/06-allowed-landing-page.png)
+<img width="777" height="192" alt="image" src="https://github.com/user-attachments/assets/8444740b-0d74-41aa-a6fb-633de1a85b65" />
 
-*Figure 17 — Application landing page displayed during
-allowed-behavior testing.*
+*Figure 17: Flask application process confinement checked using /proc/<PID>/attr/current
+During testing, the running Flask process was verified using /proc/<PID>/attr/current. This was necessary because a loaded AppArmor profile does not guarantee that the active process is confined. When the service-started process was shown as unconfined, the application was manually launched with aa-exec to ensure it ran under the intended profile for enforcement testing*
 
 ### File Upload Interface Verification
 
-![File Upload Verification](screenshots/phase-2/07-allowed-upload-page.png)
+<img width="778" height="172" alt="image" src="https://github.com/user-attachments/assets/ba1eb0e1-28f1-4171-aa0f-e4255c8e7952" />
 
 *Figure 18 — Verified that the file upload interface
 remained accessible during policy testing. Complete
@@ -205,33 +205,28 @@ file transfer functionality requires further validation.*
 
 ### Process Confinement Verification
 
-![Process Confinement](screenshots/phase-2/08-confinement-check.png)
+<img width="721" height="347" alt="image" src="https://github.com/user-attachments/assets/9d54004f-8026-4151-a897-d5466c1ece23" />
 
-*Figure 19 — Investigated the running Flask process
-to determine whether the AppArmor profile was
-actively restricting it.*
+*Figure 19: Flask application started under the AppArmor profile using aa-exec and responding to web requests*
 
 ### Manual Application Launch
 
-![Manual Application Launch](screenshots/phase-2/09-manual-launch-and-route-tests.png)
+<img width="1147" height="142" alt="image" src="https://github.com/user-attachments/assets/a0db78f0-5089-459c-bbb0-c89b75ee9d73" />
 
-*Figure 20 — Manually launched the Flask application
-under the intended AppArmor profile and reviewed
-application responses.*
+*Figure 20: Flask application listening on port 5000 during blocked-behavior testing*
 
 ### Application Port Verification
 
-![Port Verification](screenshots/phase-2/10-listening-port.png)
+<img width="1442" height="552" alt="image" src="https://github.com/user-attachments/assets/ba4fcf49-913d-4535-8b23-ce7e32411c1b" />
 
-*Figure 21 — Application launch and listening-port
-checks performed during enforcement testing.*
+*Figure 21: AppArmor audit log showing denied activity from the confined Flask process*
 
 ### AppArmor Security Audit Logs
 
-![AppArmor Audit Logs](screenshots/phase-2/11-apparmor-audit-denials.png)
+<img width="1282" height="137" alt="image" src="https://github.com/user-attachments/assets/fafc7ff3-908c-4970-b904-8a8aba91aba9" />
 
-*Figure 22 — Kernel audit logs documenting AppArmor
-security events and restricted application activity.*
+*Figure 22 — Flask process initially shown as unconfined using /proc/<PID>/attr/current
+If the output showed unconfined, the Flask process was not protected by the AppArmor profile. To fix this, the running service was stopped and the application was manually restarted using aa-exec so the Flask process would run under the intended AppArmor profile.*
 
 ---
 
@@ -248,33 +243,19 @@ were effective while maintaining essential functionality.
 
 ### Initial Process Confinement Check
 
-![Unconfined Process](screenshots/phase-2/12-initially-unconfined.png)
+<img width="1270" height="162" alt="image" src="https://github.com/user-attachments/assets/c7192b36-f826-4760-9439-bc10fd728d2f" />
+<img width="1287" height="551" alt="image" src="https://github.com/user-attachments/assets/979311a0-5333-4c88-a316-a5a878247516" />
 
 *Figure 23 — Identified that the existing Flask process
 was initially running without AppArmor confinement.*
 
 ### Linux User and Environment Verification
 
-![Linux User Verification](screenshots/phase-2/13-local-user-context.png)
+<img width="887" height="502" alt="image" src="https://github.com/user-attachments/assets/dc74bf8d-a73d-4fa9-95a8-6fffbd03b78a" />
 
-*Figure 24 — Verified the local user identity and
-application working directory during troubleshooting.*
+*Figure 24 — AppArmor audit log showing denied activity from the confined Flask process
+The Flask application was tested after being started under the AppArmor profile. The ss command confirmed that the service was listening on port 5000, and the curl request to http://127.0.0.1:5000/ returned HTTP/1.1 200 OK. This confirmed that normal web functionality remained available while the AppArmor profile was enforced.*
 
-### Blocked Shell Execution
-
-![Blocked Shell Execution](screenshots/phase-2/14-shell-execution-denied.png)
-
-*Figure 25 — AppArmor restricted the application's
-attempt to launch an interactive shell, resulting
-in a permission-denied error.*
-
-### HTTP Response Verification
-
-![HTTP Response](screenshots/phase-2/15-http-response.png)
-
-*Figure 26 — HTTP 200 OK response confirmed that the
-application landing page remained reachable under
-AppArmor enforcement.*
 
 ## Security Testing Results
 
